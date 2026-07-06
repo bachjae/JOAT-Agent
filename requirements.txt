@@ -1,0 +1,11 @@
+PyQt6
+faster-whisper
+edge-tts
+pyttsx3
+requests
+sounddevice
+numpy
+scipy
+SpeechRecognition
+pygame
+PyAudio
